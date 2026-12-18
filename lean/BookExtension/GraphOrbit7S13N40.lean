@@ -1,0 +1,26 @@
+import BookExtension.GraphCheck
+
+/-! Tabu search with simultaneous cyclic shifts on blocks [10, 10, 10, 10]. -/
+namespace BookExtension.Witness
+open LeapsInBounds.BookRamsey
+set_option maxHeartbeats 0
+set_option maxRecDepth 20000
+
+def rowsOrbit7S13N40 : List ℕ := [
+    600101683596, 100691740440, 200310786609, 399548878947, 799096710342, 499755534732,
+    999511069464, 899511558705, 699512537187, 300587188422, 245788952594, 490504164388,
+    979935635528, 860360691856, 622282450208, 145053273664, 290105498753, 580210997506,
+    61984109060, 122894476297, 139136121231, 277198501662, 554397002301, 10356117627,
+    19639542006, 39278036460, 77483379672, 154965710769, 309930372963, 618787004103,
+    459571258274, 919142515525, 739846096523, 381254306071, 762508612142, 426578289757,
+    853155531962, 606799437172, 115160988392, 230321975761]
+
+theorem lower_7_13 : LowerBound 7 13 41 :=
+  GraphCheck.sound (n:=40) (r:=7) (s:=13) rowsOrbit7S13N40 (by decide +kernel)
+#print axioms lower_7_13
+
+theorem lower_7_14 : LowerBound 7 14 41 :=
+  GraphCheck.sound (n:=40) (r:=7) (s:=14) rowsOrbit7S13N40 (by decide +kernel)
+#print axioms lower_7_14
+
+end BookExtension.Witness

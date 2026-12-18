@@ -1,0 +1,14 @@
+[
+  {
+    "id": "book-ramsey-2-15-upper-33",
+    "statementModule": "LeapsInBounds.Statements.BookRamsey",
+    "statement": "LeapsInBounds.BookRamsey.UpperBound",
+    "args": [
+      2,
+      15,
+      33
+    ],
+    "proofModule": "BookExtension.Claim2S15",
+    "theorem": "BookExtension.Claims.upper_2_15"
+  }
+]

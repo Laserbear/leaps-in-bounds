@@ -1,0 +1,17 @@
+name = "BookExtension"
+defaultTargets = ["BookExtension"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "BookExtension"
+srcDir = "lean"
+# Comparison sources use standard imports alongside the upstream module-style files.
+allowNonModules = true
+roots = [
+  "LeapsInBounds",
+  "BookExtension"
+]
