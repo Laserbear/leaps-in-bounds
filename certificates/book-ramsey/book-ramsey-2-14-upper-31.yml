@@ -6,7 +6,7 @@ lean:
   url: https://github.com/Laserbear/leaps-in-bounds/blob/7c9bdcfa973fc020c0765993c3caa27761d73a37/lean/BookExtension/Claim2S14.lean
   theorem: BookExtension.Claims.upper_2_14
 attestation:
-  by: laserbear (author check with OpenAI Codex)
+  by: laserbear
   checker: https://github.com/Laserbear/leaps-in-bounds/blob/7c9bdcfa973fc020c0765993c3caa27761d73a37/Parallel.lean
   command: >-
     lake exe cache get && export LEAN_NUM_THREADS=4 &&
