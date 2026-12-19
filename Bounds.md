@@ -1,11 +1,14 @@
 # Finite book Ramsey results
 
-The comparison uses the [registry at 0663039f](https://github.com/daniel-munro/leaps-in-bounds/tree/0663039f52af9aaa795ac1ba34be2afeb3bd437f). It covers 66 distinct pairs with 51 stronger lower endpoints and 37 stronger upper endpoints. In 14 rows the bounds agree. Only the strongest endpoint on each side is counted. The earlier upper bound of 44 for the three-page book against twenty pages is already superseded.
+The comparison uses the [registry at 0663039f](https://github.com/daniel-munro/leaps-in-bounds/tree/0663039f52af9aaa795ac1ba34be2afeb3bd437f). It covers 67 distinct pairs with 51 stronger lower endpoints and 38 stronger upper endpoints. In 15 rows the bounds agree. Only the strongest endpoint on each side is counted. The earlier upper bound of 44 for the three-page book against twenty pages is already superseded.
+
+The snapshot lists 155 pairs, of which 82 had different upper and lower bounds. The sum of upper minus lower bounds over all 155 pairs was 389. Applying this table reduces the sum to 189, a decrease of 200. This counts eliminated integer possibilities and gives each step the same weight. The comparison includes submissions awaiting review.
 
 The first column gives the numbers of pages. The last two columns link to evidence for each improved endpoint. A dash means that the snapshot already had that endpoint. The 43 and 47 upper bounds for books differing by three pages are applications of NeoKazuya’s earlier work. For the graph sources and search methods see [the graph certificates](https://github.com/daniel-munro/leaps-in-bounds/pull/588).
 
 | Pages | Earlier interval | Result | Lower evidence | Upper evidence |
 |---|---:|---:|---|---|
+| [2, 14](https://leapsinbounds.org/constants/book-ramsey-2-14/) | 31–33 | **31** | — | [Lean](lean/BookExtension/Moment2S14N31.lean) |
 | [2, 15](https://leapsinbounds.org/constants/book-ramsey-2-15/) | 33–35 | **33** | — | [Lean](lean/BookExtension/Moment2S15N33.lean) |
 | [2, 16](https://leapsinbounds.org/constants/book-ramsey-2-16/) | 35–37 | **35** | — | [Lean](lean/BookExtension/Density35.lean) |
 | [2, 17](https://leapsinbounds.org/constants/book-ramsey-2-17/) | 37–39 | **37** | — | [Lean](lean/BookExtension/Density37.lean) |

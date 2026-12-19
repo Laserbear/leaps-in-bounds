@@ -1,1 +1,3 @@
 import BookExtension.Results
+import BookExtension.Diamond
+import BookExtension.Claim2S14
